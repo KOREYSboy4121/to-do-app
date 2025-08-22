@@ -59,6 +59,7 @@ function App() {
               {todo.text}
             </span>
             <button onClick={() => deleteTodo(index)}>❌</button>
+            
           </li>
         ))}
       </ul>
